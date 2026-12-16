@@ -5,54 +5,108 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>سياسة الخصوصية - قارئ PDF</title>
 <style>
-body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;max-width:720px;margin:0 auto;padding:24px 18px 60px;color:#1b1f27;background:#fff}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.9;max-width:760px;margin:0 auto;padding:24px 18px 60px;color:#1b1f27;background:#fff}
 h1{font-size:24px;margin-bottom:4px}
 h2{font-size:18px;margin-top:28px}
 p,li{font-size:16px}
 .muted{color:#5b6472;font-size:14px}
 ul{padding-inline-start:22px}
 code{background:#f3f4f6;padding:2px 6px;border-radius:6px;font-size:14px}
+.box{background:#f7f8fa;border:1px solid #e3e6ea;border-radius:10px;padding:12px 16px}
+hr{margin:40px 0 24px;border:0;border-top:1px solid #e3e6ea}
+.en{direction:ltr;text-align:left}
 </style>
 </head>
 <body>
+
 <h1>سياسة الخصوصية</h1>
 <p class="muted">تطبيق قارئ PDF (com.moham.qulpdf) - آخر تحديث: 16 ديسمبر 2026</p>
 
-<p>تطبيق قارئ PDF تطبيق لفتح وعرض ملفات PDF على الموبايل. هذه الصفحة توضح ببساطة إيه البيانات اللي بتتعامل معاها التطبيق.</p>
+<p>تطبيق قارئ PDF تطبيق مجاني لفتح وعرض ملفات PDF على الموبايل. هذه الصفحة توضح بالتفصيل البيانات التي يتعامل معها التطبيق: <strong>التطبيق نفسه لا يجمع بياناتك</strong>، أما <strong>الإعلانات</strong> فتعتمد على Google AdMob، وهو SDK يجمع بياناته الخاصة وفق توثيق Google المبين أدناه.</p>
 
-<h2>١. التطبيق مش بيجمع بياناتك</h2>
+<h2>١. التطبيق نفسه لا يجمع بياناتك</h2>
 <ul>
-<li>التطبيق لا يجمع ولا يخزّن ولا يرسل أي بيانات شخصية عنك.</li>
-<li>لا يوجد تسجيل حساب ولا تسجيل دخول.</li>
-<li>لا يطلب التطبيق أي صلاحيات على جهازك.</li>
-</ul>
-
-<h2>٢. ملفاتك تفضل على جهازك</h2>
-<ul>
-<li>الملفات التي تفتحها لا تُرفع إلى أي سيرفر ولا تُشارك مع أي طرف.</li>
+<li>لا يوجد حساب ولا تسجيل دخول، ولا يطلب التطبيق اسمك أو بريدك أو رقم هاتفك.</li>
+<li>ملفات PDF التي تفتحها لا تُرفع إلى أي سيرفر ولا تُشارك مع أي طرف. التطبيق ينسخ الملف إلى مساحة خاصة به على جهازك لعرضه فقط، ولا يرسله لأي مكان.</li>
+<li>التطبيق لا يرسل أسماء ملفاتك ولا محتواها إلى أي جهة.</li>
 <li>التطبيق يحتفظ على جهازك فقط بقائمة آخر الملفات التي فتحتها ورقم آخر صفحة وصلت لها، لتسهيل الرجوع لها. يمكنك حذف هذه البيانات بمسح بيانات التطبيق أو إلغاء تثبيته.</li>
+<li>الصلاحيات: التطبيق لا يطلب أي صلاحيات حساسة (لا كاميرا، ولا جهات اتصال، ولا موقع، ولا وصول كامل للتخزين). الصلاحيتان الوحيدتان في نسخة المتجر هما <code>INTERNET</code> و<code>ACCESS_NETWORK_STATE</code>، وتُستخدمان فقط لتحميل الإعلانات والتأكد من وجود اتصال. النسخة الخاصة بدون إعلانات لا تطلب أي صلاحية.</li>
 </ul>
 
-<h2>٣. الإعلانات</h2>
-<p>التطبيق مجاني ويعرض إعلانات من خدمة Google AdMob. قد تجمع Google ومزوّدو الإعلانات معرّفات الجهاز ومعرّفات الإعلانات وبيانات تقريبية عن الاستخدام، لعرض الإعلانات وقياس أدائها ومنع الاحتيال، وذلك وفق سياسة خصوصية Google:</p>
-<p><a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a></p>
-<p>يمكنك ضبط أو حذف معرّف الإعلانات من إعدادات جهازك (الإعدادات ← Google ← الإعلانات).</p>
+<h2>٢. الإعلانات (Google AdMob)</h2>
+<p>التطبيق مجاني ويعرض بانر إعلانات من خدمة Google AdMob (Google Mobile Ads SDK). هذا الـ SDK يجمع ويشارك تلقائيًا، حسب توثيق Google لبيانات AdMob في Google Play، الأنواع التالية:</p>
+<ul>
+<li><strong>عنوان IP:</strong> قد يُستخدم لتقدير الموقع الجغرافي التقريبي للجهاز.</li>
+<li><strong>تفاعلات المستخدم:</strong> تفاعلاتك مع التطبيق، مثل فتح التطبيق والضغطات ومشاهدة الفيديو.</li>
+<li><strong>معلومات تشخيصية:</strong> معلومات عن أداء التطبيق والـ SDK، مثل سجلات الأعطال ووقت بدء التطبيق ومعدل التعليق واستهلاك الطاقة.</li>
+<li><strong>معرّفات الجهاز والحساب:</strong> معرّف الإعلانات في أندرويد (Ad ID)، ومعرّف مجموعة التطبيقات (App Set ID)، ومعرّفات أخرى متعلقة بالحسابات المسجّلة على الجهاز إن وُجدت.</li>
+</ul>
+<p>تُستخدم هذه البيانات لأغراض: عرض الإعلانات وقياس أدائها (التسويق والإعلان)، والتحليلات، ومنع الاحتيال والأمان. كل البيانات التي يجمعها الـ SDK مشفّرة أثناء النقل باستخدام TLS. وقد تُشارك هذه البيانات مع Google وشركائها ومزوّدي الإعلانات وفق سياسات Google.</p>
+<p class="box">التطبيق لا يحتوي على أي SDK تحليلات آخر تابع لنا، ولا نستخدم بياناتك لأي غرض غير ما ذُكر في هذه الصفحة.</p>
+<ul>
+<li>سياسة خصوصية Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>كيف تستخدم Google البيانات في الإعلانات: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+<li>توثيق بيانات AdMob لـ Google Play: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+</ul>
+<p>يمكنك إعادة تعيين أو حذف معرّف الإعلانات من إعدادات جهازك: الإعدادات ← Google ← الإعلانات (ثم «حذف معرّف الإعلانات»).</p>
 
-<h2>٤. الأطفال</h2>
-<p>التطبيق غير موجّه للأطفال، ولا يجمع بيانات عنهم عن قصد.</p>
+<h2>٣. الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال، ولا نجمع بيانات عنهم عن قصد.</p>
+
+<h2>٤. الاحتفاظ بالبيانات وحذفها</h2>
+<p>بيانات التطبيق المحلية (قائمة الملفات وآخر صفحة) تبقى على جهازك وتُحذف بمسح بيانات التطبيق أو إلغاء تثبيته. بيانات الإعلانات التي يجمعها AdMob تُدار من Google وفق سياساتها، ويمكنك التحكم في معرّف الإعلانات من إعدادات الجهاز كما هو موضح أعلاه.</p>
 
 <h2>٥. التغييرات على هذه السياسة</h2>
-<p>إذا تغيّرت طريقة عمل التطبيق، سيتم تحديث هذه الصفحة وتغيير تاريخ آخر تحديث أعلاها.</p>
+<p>إذا تغيّرت طريقة عمل التطبيق، سنحدّث هذه الصفحة ونغيّر تاريخ آخر تحديث أعلاها.</p>
 
 <h2>٦. التواصل</h2>
 <p>لأي سؤال أو طلب يتعلق بالخصوصية: <a href="mailto:mohammedey100@gmail.com">mohammedey100@gmail.com</a></p>
 
 <hr>
-<h2 dir="ltr" style="text-align:left">Privacy Policy (English summary)</h2>
-<div dir="ltr" style="text-align:left">
-<p>The PDF Reader app (com.moham.qulpdf) does not collect, store or transmit any personal data. It requests no device permissions, and the documents you open never leave your phone. The app keeps only a local list of recently opened files and the last page read.</p>
-<p>The app is free and shows ads from Google AdMob. Google and its ad partners may collect device and advertising identifiers and approximate usage data to serve and measure ads, under Google's advertising policies (link above). You can reset or delete your advertising ID in your device settings.</p>
-<p>The app is not directed to children. Questions: mohammedey100@gmail.com</p>
+
+<div class="en">
+<h1>Privacy Policy (English)</h1>
+<p class="muted">PDF Reader (com.moham.qulpdf) - last updated: 16 December 2026</p>
+
+<p>The PDF Reader app is a free app for opening and viewing PDF files on Android. This page explains what data the app and its advertising SDK handle: <strong>the app itself does not collect your data</strong>, while <strong>advertising</strong> is provided by Google AdMob, an SDK that collects its own data as documented by Google below.</p>
+
+<h2>1. The app itself does not collect your data</h2>
+<ul>
+<li>There is no account and no sign-in. The app never asks for your name, email address or phone number.</li>
+<li>PDF files you open are never uploaded to a server and never shared with anyone. The app copies a file into its own private storage on your device only in order to display it, and does not send it anywhere.</li>
+<li>The app does not send your file names or file contents to any party.</li>
+<li>The app keeps only a local list of recently opened files and the last page read, so you can return to them. You can delete this by clearing the app's data or uninstalling the app.</li>
+<li>Permissions: the app requests no sensitive permissions (no camera, contacts, location or full storage access). The store build declares only <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>, used solely to load ads and to check connectivity. A private build without ads requests no permissions.</li>
+</ul>
+
+<h2>2. Advertising (Google AdMob)</h2>
+<p>The app is free and shows a banner ad from Google AdMob (Google Mobile Ads SDK). According to Google's AdMob Play data disclosure documentation, the SDK automatically collects and shares:</p>
+<ul>
+<li><strong>IP address</strong>, which may be used to estimate the device's general location.</li>
+<li><strong>User product interactions</strong>, such as app launch, taps and video views.</li>
+<li><strong>Diagnostic information</strong> about app and SDK performance, including crash logs, app launch time, hang rate and energy usage.</li>
+<li><strong>Device and account identifiers</strong>: the Android advertising ID, the app set ID and, where applicable, other identifiers related to accounts signed in on the device.</li>
+</ul>
+<p>This data is used for advertising and marketing, analytics, and fraud prevention and security. All data collected by the SDK is encrypted in transit using TLS. It may be shared with Google, its partners and ad providers under Google's policies. The app includes no other analytics SDK of ours, and we do not use your data for any purpose other than those described here.</p>
+<ul>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>How Google uses data in ads: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+<li>AdMob Play data disclosure documentation: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+</ul>
+<p>You can reset or delete your advertising ID in your device settings: Settings &rarr; Google &rarr; Ads (then "Delete advertising ID").</p>
+
+<h2>3. Children</h2>
+<p>The app is not directed to children, and we do not knowingly collect data about them.</p>
+
+<h2>4. Data retention and deletion</h2>
+<p>Local app data (the file list and last page read) stays on your device and is removed by clearing the app's data or uninstalling the app. Ad data collected by AdMob is handled by Google under its policies, and you can control your advertising ID in your device settings as described above.</p>
+
+<h2>5. Changes to this policy</h2>
+<p>If the app's behaviour changes, we will update this page and change the last-updated date at the top.</p>
+
+<h2>6. Contact</h2>
+<p>For any privacy question or request: <a href="mailto:mohammedey100@gmail.com">mohammedey100@gmail.com</a></p>
 </div>
+
 </body>
 </html>
